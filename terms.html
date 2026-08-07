@@ -13,47 +13,196 @@
     a { color: #22C55E; }
     .brand { color: #22C55E; }
     .caps { font-weight: 700; color: #0A0A0A; }
+    .langbar { display: flex; gap: 8px; justify-content: flex-end; margin-bottom: 16px; }
+    .langbar button { font: inherit; font-size: 13px; font-weight: 700; padding: 5px 14px; border-radius: 999px;
+      border: 1.5px solid #E5E5E5; background: #FFF; color: #9A9A9A; cursor: pointer; }
+    .langbar button.on { border-color: #22C55E; color: #22C55E; }
+    .key { border-left: 3px solid #22C55E; padding-left: 14px; background: #F7FDF9; }
   </style>
 </head>
 <body>
+  <div class="langbar">
+    <button id="btnFr" type="button">FR</button>
+    <button id="btnEn" type="button">EN</button>
+  </div>
   <h1>R<span class="brand">y</span>der<span class="brand">C</span>om<sup>®</sup></h1>
-  <div class="date">Conditions Generales d'Utilisation — Version 1.0 — Juin 2026</div>
+
+  <!-- ══════════════════════════ FRANÇAIS ══════════════════════════ -->
+  <div data-l="fr">
+  <div class="date">Conditions Générales d'Utilisation — Version 2.0 — Août 2026</div>
 
   <h2>Article 1 — Acceptation</h2>
-  <p>En creant un compte ou en utilisant RyderCom, vous acceptez sans reserve les presentes Conditions. Si vous n'acceptez pas ces Conditions, vous devez cesser toute utilisation.</p>
+  <p>En créant un compte ou en utilisant RyderCom, vous acceptez sans réserve les présentes Conditions. Si vous ne les acceptez pas, vous devez cesser toute utilisation.</p>
 
-  <h2>Article 2 — Editeur</h2>
-  <p>RyderCom est edite par F2I Consulting, France. RyderCom® est une marque deposee a l'INPI.<br>
+  <h2>Article 2 — Éditeur</h2>
+  <p>RyderCom est édité par F2I Consulting, France. RyderCom® est une marque déposée à l'INPI.<br>
   Contact : <a href="mailto:f2i.consulting@gmail.com">f2i.consulting@gmail.com</a></p>
 
-  <h2>Article 3 — Age minimum</h2>
-  <p>L'utilisation de RyderCom est strictement reservee aux personnes agees d'au moins 16 ans.</p>
+  <h2>Article 3 — Âge minimum</h2>
+  <p>L'utilisation de RyderCom est strictement réservée aux personnes âgées d'au moins 16 ans.</p>
 
-  <h2>Article 4 — Donnees personnelles</h2>
-  <p>Voir notre <a href="privacy.html">Politique de confidentialite</a> complete.</p>
+  <h2>Article 4 — Description du service</h2>
+  <p>RyderCom est une application d'intercom pour motards. Elle permet à un groupe (une « meute ») de se parler en temps réel pendant un trajet, via la connexion de données de chaque téléphone.</p>
+  <p>Le service dépend de la couverture réseau mobile de chaque participant. Des coupures, des interruptions ou une dégradation de la qualité audio peuvent survenir en zone mal couverte : cela n'est pas constitutif d'un défaut du service.</p>
 
-  <h2>Article 5 — Securite routiere</h2>
-  <p>RyderCom est concu pour etre utilise exclusivement avec un equipement audio homologue.</p>
+  <h2>Article 5 — Compte utilisateur</h2>
+  <p>Vous êtes responsable de la confidentialité de vos identifiants et de l'usage qui est fait de votre compte. Un compte est personnel et ne peut être cédé.</p>
+  <p>Vous pouvez supprimer votre compte à tout moment depuis les paramètres de l'application. Les conséquences exactes de cette suppression, y compris ce qui subsiste après elle, sont décrites dans la <a href="privacy.html">Politique de confidentialité</a>.</p>
+
+  <h2>Article 6 — Abonnement RyderCrew</h2>
+  <p>RyderCom s'utilise gratuitement en formule <strong>RyderDuo</strong>. La formule <strong>RyderCrew</strong>, payante, débloque les fonctions étendues décrites dans l'application.</p>
+  <p>Les abonnements sont vendus, encaissés et gérés <strong>par Google Play ou par l'App Store</strong>, selon la boutique par laquelle vous souscrivez. Les prix affichés dans l'application au moment de la souscription font foi, toutes taxes comprises.</p>
+  <p>L'abonnement est à <strong>reconduction automatique</strong>. Il se renouvelle à échéance sauf résiliation au moins 24 heures avant la fin de la période en cours. <strong>La résiliation s'effectue depuis les réglages de votre compte Google Play ou App Store</strong>, et nulle part ailleurs : ni la désinstallation de l'application, ni la suppression de votre compte RyderCom n'annulent un abonnement.</p>
+  <p>Les demandes de remboursement relèvent de la politique de la boutique auprès de laquelle l'achat a été effectué, et doivent lui être adressées.</p>
+  <p>Un abonnement appartient au compte de boutique qui l'a payé. Il est rattaché à un unique compte RyderCom, sur lequel il ouvre les droits RyderCrew, quelle que soit la plateforme.</p>
+
+  <h2 id="appareils">Article 7 — Limite d'appareils</h2>
+  <div class="key">
+  <p>Un abonnement RyderCrew est <strong>personnel</strong>. Il peut être utilisé sur <strong>deux appareils au maximum</strong>.</p>
+  <p>L'activation sur un troisième appareil est possible : elle libère automatiquement la place du téléphone le plus anciennement utilisé. Celui-ci ne peut alors plus revendiquer cet abonnement pendant <strong>30 jours</strong>.</p>
+  <p>Si votre abonnement est rattaché à un autre compte RyderCom, vous en êtes averti par e-mail à l'adresse de votre compte. Vous pouvez le récupérer en vous reconnectant avec votre compte de boutique, dans la limite décrite ci-dessus.</p>
+  <p>Ce décompte est attaché à l'abonnement et non à votre compte RyderCom : supprimer puis recréer un compte ne le remet pas à zéro. Le détail technique de ce mécanisme et les données qu'il met en œuvre sont exposés au § 6 de la <a href="privacy.html">Politique de confidentialité</a>.</p>
+  </div>
+
+  <h2>Article 8 — Droit de rétractation</h2>
+  <p>S'agissant d'un contenu numérique fourni immédiatement, vous reconnaissez, en souscrivant, demander l'exécution immédiate du service et renoncer de ce fait à votre droit de rétractation de 14 jours, conformément à l'article L.221-28 du Code de la consommation.</p>
+  <p>Les boutiques appliquent par ailleurs leurs propres conditions de remboursement, souvent plus favorables : adressez-vous à elles en priorité.</p>
+
+  <h2>Article 9 — Sécurité routière</h2>
+  <p>RyderCom est conçu pour être utilisé exclusivement avec un équipement audio homologué, installé conformément à la réglementation applicable dans votre pays.</p>
   <p class="caps">EN UTILISANT RYDERCOM, VOUS RECONNAISSEZ ET ACCEPTEZ QUE :<br>
-  — VOUS ETES SEUL RESPONSABLE DE VOTRE CONDUITE A TOUT MOMENT<br>
-  — RYDERCOM NE PEUT EN AUCUN CAS ETRE TENU RESPONSABLE D'UN ACCIDENT, BLESSURE, DECES OU DOMMAGE SURVENU PENDANT L'UTILISATION<br>
-  — VOUS ASSUMEZ L'INTEGRALITE DES RISQUES LIES A L'UTILISATION PENDANT LA CONDUITE</p>
+  — VOUS ÊTES SEUL RESPONSABLE DE VOTRE CONDUITE À TOUT MOMENT<br>
+  — VOUS DEVEZ RESPECTER LE CODE DE LA ROUTE ET NE JAMAIS MANIPULER VOTRE TÉLÉPHONE EN ROULANT<br>
+  — RYDERCOM NE PEUT EN AUCUN CAS ÊTRE TENU RESPONSABLE D'UN ACCIDENT, BLESSURE, DÉCÈS OU DOMMAGE SURVENU PENDANT L'UTILISATION<br>
+  — VOUS ASSUMEZ L'INTÉGRALITÉ DES RISQUES LIÉS À L'UTILISATION PENDANT LA CONDUITE</p>
+  <p>RyderCom n'est pas un dispositif de sécurité et ne doit jamais être utilisé comme moyen d'alerte ou de secours.</p>
 
-  <h2>Article 6 — Limitation de responsabilite</h2>
-  <p class="caps">RYDERCOM EST FOURNI "TEL QUEL" SANS GARANTIE D'AUCUNE SORTE. EN AUCUN CAS RYDERCOM, SES DIRIGEANTS OU PARTENAIRES NE POURRONT ETRE TENUS RESPONSABLES DE DOMMAGES DIRECTS, INDIRECTS, ACCESSOIRES, SPECIAUX OU PUNITIFS.</p>
+  <h2>Article 10 — Limitation de responsabilité</h2>
+  <p class="caps">DANS LES LIMITES PERMISES PAR LA LOI, RYDERCOM EST FOURNI « TEL QUEL », SANS GARANTIE QUE LE SERVICE SERA ININTERROMPU OU EXEMPT D'ERREUR. F2I CONSULTING NE SAURAIT ÊTRE TENU RESPONSABLE DES DOMMAGES INDIRECTS, ET NOTAMMENT D'UNE PERTE D'EXPLOITATION, D'UNE PERTE DE DONNÉES OU D'UN PRÉJUDICE D'IMAGE.</p>
+  <p>Ces limitations ne s'appliquent ni en cas de faute lourde ou dolosive, ni en cas de dommage corporel, ni à la garantie légale de conformité et à la garantie des vices cachés, dont vous bénéficiez de plein droit en votre qualité de consommateur (articles L.217-1 et suivants du Code de la consommation et 1641 et suivants du Code civil). Aucune clause des présentes ne peut vous priver de ces garanties.</p>
 
-  <h2>Article 7 — Compte utilisateur</h2>
-  <p>Vous pouvez supprimer votre compte depuis les parametres de l'application. Vos donnees seront effacees sous 30 jours. RyderCom se reserve le droit de suspendre tout compte en cas de violation des presentes Conditions.</p>
+  <h2>Article 11 — Usage acceptable</h2>
+  <p>Vous vous engagez à ne pas utiliser RyderCom pour harceler, menacer ou nuire à autrui, à ne pas tenter d'en contourner les protections, d'en décompiler le code, d'en perturber le fonctionnement, ni de partager un abonnement au-delà des limites de l'article 7.</p>
 
-  <h2>Article 8 — Propriete intellectuelle</h2>
-  <p>RyderCom, son logo, son design et son code sont proteges par les lois sur la propriete intellectuelle. Toute reproduction sans autorisation est interdite.</p>
+  <h2>Article 12 — Suspension et résiliation</h2>
+  <p>F2I Consulting peut suspendre ou résilier un compte en cas de manquement caractérisé aux présentes Conditions, après vous en avoir informé et, sauf urgence ou manquement grave, vous avoir laissé la possibilité d'y remédier. Vous pouvez contester une telle décision à l'adresse de contact ci-dessus.</p>
 
-  <h2>Article 9 — Modifications</h2>
-  <p>RyderCom se reserve le droit de modifier ces Conditions. Vous serez notifie de tout changement significatif.</p>
+  <h2>Article 13 — Données personnelles</h2>
+  <p>Le traitement de vos données est décrit dans notre <a href="privacy.html">Politique de confidentialité</a>, qui fait partie intégrante des présentes Conditions.</p>
 
-  <h2>Article 10 — Loi applicable</h2>
-  <p>Ces Conditions sont regies par le droit francais. Tout litige sera soumis aux tribunaux francais.</p>
+  <h2>Article 14 — Propriété intellectuelle</h2>
+  <p>RyderCom, son nom, son logo, son design, son code et ses contenus sont protégés par les lois sur la propriété intellectuelle. Votre abonnement vous confère un droit d'usage personnel et non exclusif de l'application, à l'exclusion de tout autre droit. Toute reproduction non autorisée est interdite.</p>
 
-  <p style="margin-top:40px;font-size:12px;color:#9A9A9A;">© 2026 RyderCom® — F2I Consulting — Tous droits reserves</p>
+  <h2>Article 15 — Modifications</h2>
+  <p>F2I Consulting peut modifier les présentes Conditions. Tout changement significatif vous sera notifié dans l'application ou par e-mail avant son entrée en vigueur. La poursuite de l'utilisation du service vaut acceptation ; à défaut, vous pouvez résilier votre abonnement auprès de votre boutique.</p>
+
+  <h2>Article 16 — Droit applicable et règlement des litiges</h2>
+  <p>Les présentes Conditions sont régies par le droit français.</p>
+  <p>En cas de différend, contactez-nous d'abord à <a href="mailto:f2i.consulting@gmail.com">f2i.consulting@gmail.com</a> : la plupart se règlent ainsi. Si aucune solution amiable n'est trouvée, vous pouvez recourir gratuitement à un médiateur de la consommation, ou saisir la plateforme européenne de règlement en ligne des litiges : <a href="https://ec.europa.eu/consumers/odr" target="_blank" rel="noopener">ec.europa.eu/consumers/odr</a>.</p>
+  <p>À défaut d'accord, le litige sera porté devant les tribunaux compétents. En votre qualité de consommateur, vous conservez le droit de saisir la juridiction de votre lieu de résidence.</p>
+
+  <p style="margin-top:40px;font-size:12px;color:#9A9A9A;">© 2026 RyderCom® — F2I Consulting — Tous droits réservés</p>
+  </div>
+
+  <!-- ══════════════════════════ ENGLISH ══════════════════════════ -->
+  <div data-l="en" hidden>
+  <div class="date">Terms of Use — Version 2.0 — August 2026</div>
+
+  <h2>Article 1 — Acceptance</h2>
+  <p>By creating an account or using RyderCom, you accept these Terms in full. If you do not accept them, you must stop using the service.</p>
+
+  <h2>Article 2 — Publisher</h2>
+  <p>RyderCom is published by F2I Consulting, France. RyderCom® is a trademark registered with the INPI.<br>
+  Contact: <a href="mailto:f2i.consulting@gmail.com">f2i.consulting@gmail.com</a></p>
+
+  <h2>Article 3 — Minimum age</h2>
+  <p>RyderCom may only be used by people aged 16 or over.</p>
+
+  <h2>Article 4 — What the service is</h2>
+  <p>RyderCom is an intercom app for motorcyclists. It lets a group (a "pack") talk in real time while riding, over each phone's mobile data connection.</p>
+  <p>The service depends on each participant's mobile coverage. Dropouts, interruptions or degraded audio quality may occur in poorly covered areas; this does not constitute a defect in the service.</p>
+
+  <h2>Article 5 — Your account</h2>
+  <p>You are responsible for keeping your credentials confidential and for the use made of your account. An account is personal and may not be transferred.</p>
+  <p>You may delete your account at any time from the app settings. The exact consequences of deletion, including what remains afterwards, are set out in the <a href="privacy.html">Privacy Policy</a>.</p>
+
+  <h2>Article 6 — RyderCrew subscription</h2>
+  <p>RyderCom is free to use on the <strong>RyderDuo</strong> plan. The paid <strong>RyderCrew</strong> plan unlocks the extended features described in the app.</p>
+  <p>Subscriptions are sold, charged and managed <strong>by Google Play or by the App Store</strong>, depending on where you subscribe. The prices displayed in the app at the time of purchase are the applicable prices, inclusive of tax.</p>
+  <p>Subscriptions <strong>renew automatically</strong>. They renew at the end of each period unless cancelled at least 24 hours before that period ends. <strong>Cancellation is done from your Google Play or App Store account settings</strong>, and nowhere else: neither uninstalling the app nor deleting your RyderCom account cancels a subscription.</p>
+  <p>Refund requests are governed by the policy of the store where the purchase was made and must be addressed to that store.</p>
+  <p>A subscription belongs to the store account that paid for it. It is attached to a single RyderCom account, on which it grants RyderCrew rights, regardless of platform.</p>
+
+  <h2>Article 7 — Device limit</h2>
+  <div class="key">
+  <p>A RyderCrew subscription is <strong>personal</strong>. It may be used on <strong>two devices at most</strong>.</p>
+  <p>Activation on a third device is possible: it automatically releases the slot of the least recently used phone. That phone can then no longer claim the subscription for <strong>30 days</strong>.</p>
+  <p>If your subscription is attached to another RyderCom account, you are notified by e-mail at your account address. You can reclaim it by signing in again with your store account, within the limit described above.</p>
+  <p>This count is attached to the subscription, not to your RyderCom account: deleting and re-creating an account does not reset it. The technical detail of this mechanism and the data it uses are set out in § 6 of the <a href="privacy.html">Privacy Policy</a>.</p>
+  </div>
+
+  <h2>Article 8 — Right of withdrawal</h2>
+  <p>As this is digital content supplied immediately, by subscribing you request immediate performance of the service and thereby waive your 14-day right of withdrawal, in accordance with Article L.221-28 of the French Consumer Code.</p>
+  <p>The stores apply their own refund terms, which are often more favourable: contact them first.</p>
+
+  <h2>Article 9 — Road safety</h2>
+  <p>RyderCom is designed to be used exclusively with approved audio equipment, installed in accordance with the regulations applicable in your country.</p>
+  <p class="caps">BY USING RYDERCOM, YOU ACKNOWLEDGE AND ACCEPT THAT:<br>
+  — YOU ALONE ARE RESPONSIBLE FOR YOUR RIDING AT ALL TIMES<br>
+  — YOU MUST OBEY TRAFFIC LAW AND NEVER HANDLE YOUR PHONE WHILE RIDING<br>
+  — RYDERCOM CANNOT UNDER ANY CIRCUMSTANCES BE HELD LIABLE FOR ANY ACCIDENT, INJURY, DEATH OR DAMAGE OCCURRING DURING USE<br>
+  — YOU ASSUME ALL RISKS ASSOCIATED WITH USE WHILE RIDING</p>
+  <p>RyderCom is not a safety device and must never be relied upon as a means of alert or rescue.</p>
+
+  <h2>Article 10 — Limitation of liability</h2>
+  <p class="caps">TO THE EXTENT PERMITTED BY LAW, RYDERCOM IS PROVIDED "AS IS", WITHOUT WARRANTY THAT THE SERVICE WILL BE UNINTERRUPTED OR ERROR-FREE. F2I CONSULTING SHALL NOT BE LIABLE FOR INDIRECT DAMAGES, INCLUDING LOSS OF BUSINESS, LOSS OF DATA OR REPUTATIONAL HARM.</p>
+  <p>These limitations do not apply in the event of gross negligence or wilful misconduct, nor to personal injury, nor to the statutory guarantee of conformity and the guarantee against hidden defects, which you enjoy as of right in your capacity as a consumer (Articles L.217-1 et seq. of the French Consumer Code and 1641 et seq. of the Civil Code). No provision of these Terms may deprive you of those guarantees.</p>
+
+  <h2>Article 11 — Acceptable use</h2>
+  <p>You agree not to use RyderCom to harass, threaten or harm others, not to attempt to circumvent its protections, decompile its code or disrupt its operation, and not to share a subscription beyond the limits of Article 7.</p>
+
+  <h2>Article 12 — Suspension and termination</h2>
+  <p>F2I Consulting may suspend or terminate an account in the event of a clear breach of these Terms, after informing you and, save in cases of urgency or serious breach, giving you the opportunity to remedy it. You may challenge such a decision at the contact address above.</p>
+
+  <h2>Article 13 — Personal data</h2>
+  <p>The processing of your data is described in our <a href="privacy.html">Privacy Policy</a>, which forms an integral part of these Terms.</p>
+
+  <h2>Article 14 — Intellectual property</h2>
+  <p>RyderCom, its name, logo, design, code and content are protected by intellectual property law. Your subscription grants you a personal, non-exclusive right to use the app, and no other right. Unauthorised reproduction is prohibited.</p>
+
+  <h2>Article 15 — Changes</h2>
+  <p>F2I Consulting may amend these Terms. Any significant change will be notified in the app or by e-mail before it takes effect. Continued use of the service constitutes acceptance; otherwise, you may cancel your subscription through your store.</p>
+
+  <h2>Article 16 — Governing law and dispute resolution</h2>
+  <p>These Terms are governed by French law.</p>
+  <p>In the event of a dispute, contact us first at <a href="mailto:f2i.consulting@gmail.com">f2i.consulting@gmail.com</a> — most matters are settled that way. If no amicable solution is found, you may use a consumer mediator free of charge, or refer the matter to the European online dispute resolution platform: <a href="https://ec.europa.eu/consumers/odr" target="_blank" rel="noopener">ec.europa.eu/consumers/odr</a>.</p>
+  <p>Failing agreement, the dispute will be brought before the competent courts. As a consumer, you retain the right to bring proceedings before the courts of your place of residence.</p>
+
+  <p style="margin-top:40px;font-size:12px;color:#9A9A9A;">© 2026 RyderCom® — F2I Consulting — All rights reserved</p>
+  </div>
+
+<script>
+(function () {
+  var TITRES = { fr: "RyderCom — Conditions d'utilisation", en: "RyderCom — Terms of Use" };
+  var bFr = document.getElementById('btnFr'), bEn = document.getElementById('btnEn');
+  function set(l) {
+    document.documentElement.lang = l;
+    document.title = TITRES[l];
+    var blocs = document.querySelectorAll('[data-l]');
+    for (var i = 0; i < blocs.length; i++) blocs[i].hidden = (blocs[i].getAttribute('data-l') !== l);
+    bFr.className = (l === 'fr') ? 'on' : '';
+    bEn.className = (l === 'en') ? 'on' : '';
+    try { localStorage.setItem('rc_legal_lang', l); } catch (e) {}
+  }
+  var choix = null;
+  try { choix = localStorage.getItem('rc_legal_lang'); } catch (e) {}
+  if (choix !== 'fr' && choix !== 'en') {
+    choix = String(navigator.language || 'fr').toLowerCase().indexOf('fr') === 0 ? 'fr' : 'en';
+  }
+  bFr.onclick = function () { set('fr'); };
+  bEn.onclick = function () { set('en'); };
+  set(choix);
+})();
+</script>
 </body>
 </html>

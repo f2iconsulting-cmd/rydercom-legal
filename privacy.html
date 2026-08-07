@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>RyderCom — Politique de confidentialite</title>
+  <title>RyderCom — Politique de confidentialité</title>
   <style>
     body { font-family: -apple-system, sans-serif; max-width: 700px; margin: 0 auto; padding: 40px 24px; color: #0A0A0A; line-height: 1.7; }
     h1 { font-size: 28px; font-weight: 900; margin-bottom: 8px; }
@@ -12,48 +12,218 @@
     .date { color: #9A9A9A; font-size: 13px; margin-bottom: 32px; }
     a { color: #22C55E; }
     .brand { color: #22C55E; }
+    .langbar { display: flex; gap: 8px; justify-content: flex-end; margin-bottom: 16px; }
+    .langbar button { font: inherit; font-size: 13px; font-weight: 700; padding: 5px 14px; border-radius: 999px;
+      border: 1.5px solid #E5E5E5; background: #FFF; color: #9A9A9A; cursor: pointer; }
+    .langbar button.on { border-color: #22C55E; color: #22C55E; }
+    table { border-collapse: collapse; width: 100%; margin-bottom: 16px; font-size: 14px; }
+    th, td { border: 1px solid #E5E5E5; padding: 8px 10px; text-align: left; vertical-align: top; color: #444; }
+    th { background: #FAFAFA; color: #0A0A0A; font-weight: 700; }
+    .wrap { overflow-x: auto; }
+    .key { border-left: 3px solid #22C55E; padding-left: 14px; background: #F7FDF9; }
   </style>
 </head>
 <body>
+  <div class="langbar">
+    <button id="btnFr" type="button">FR</button>
+    <button id="btnEn" type="button">EN</button>
+  </div>
   <h1>R<span class="brand">y</span>der<span class="brand">C</span>om<sup>®</sup></h1>
-  <div class="date">Politique de confidentialite — Version 1.0 — Juin 2026</div>
+
+  <!-- ══════════════════════════ FRANÇAIS ══════════════════════════ -->
+  <div data-l="fr">
+  <div class="date">Politique de confidentialité — Version 2.0 — Août 2026</div>
 
   <h2>1. Qui sommes-nous ?</h2>
-  <p>RyderCom est edite par F2I Consulting, France. RyderCom® est une marque deposee a l'INPI.</p>
+  <p>RyderCom est édité par F2I Consulting, France, responsable du traitement de vos données. RyderCom® est une marque déposée à l'INPI.</p>
   <p>Contact : <a href="mailto:f2i.consulting@gmail.com">f2i.consulting@gmail.com</a></p>
 
-  <h2>2. Age minimum</h2>
-  <p>L'utilisation de RyderCom est reservee aux personnes agees d'au moins 16 ans. En creant un compte, vous certifiez avoir l'age requis.</p>
+  <h2>2. Âge minimum</h2>
+  <p>L'utilisation de RyderCom est réservée aux personnes âgées d'au moins 16 ans. En créant un compte, vous certifiez avoir l'âge requis.</p>
 
-  <h2>3. Donnees collectees</h2>
-  <p>RyderCom collecte uniquement les donnees necessaires au fonctionnement du service :</p>
-  <p>— Adresse email (identification et securite du compte)<br>
-  — Pseudo et informations de profil (monture, preferences)<br>
-  — Donnees de session et de connexion<br>
-  — Donnees techniques (type d'appareil, version de l'app)</p>
+  <h2>3. Données collectées, finalités et bases légales</h2>
+  <p>RyderCom collecte uniquement les données nécessaires au fonctionnement du service. Pour chacune, voici pourquoi nous la traitons, sur quel fondement juridique, et combien de temps nous la conservons.</p>
+  <div class="wrap">
+  <table>
+    <tr><th>Donnée</th><th>Finalité</th><th>Base légale</th><th>Conservation</th></tr>
+    <tr><td>Adresse e-mail</td><td>Identification, sécurité du compte, messages de service</td><td>Exécution du contrat</td><td>Durée du compte, puis effacée sous 30 jours</td></tr>
+    <tr><td>Pseudo, profil, monture, préférences</td><td>Fonctionnement de l'application et affichage aux autres membres de votre meute</td><td>Exécution du contrat</td><td>Durée du compte, puis effacée sous 30 jours</td></tr>
+    <tr><td>Données de session (participants, horodatages, invitations)</td><td>Permettre à une meute de rouler ensemble</td><td>Exécution du contrat</td><td>Supprimées à la fin de la session</td></tr>
+    <tr><td>Données techniques (modèle d'appareil, système, version de l'app)</td><td>Assistance et diagnostic</td><td>Intérêt légitime (fournir un service qui fonctionne)</td><td>12 mois</td></tr>
+    <tr><td>Journaux de diagnostic</td><td>Comprendre un incident que vous nous signalez</td><td>Votre geste explicite d'envoi</td><td>12 mois</td></tr>
+    <tr><td>Identifiant d'achat de la boutique (Google&nbsp;Play, App&nbsp;Store)</td><td>Vérifier qu'un abonnement est réel et actif</td><td>Exécution du contrat</td><td>Durée de vie de l'abonnement chez la boutique</td></tr>
+    <tr><td><strong>Empreinte d'appareil</strong> (voir §&nbsp;6)</td><td>Empêcher qu'un même abonnement soit partagé entre un nombre illimité de personnes</td><td>Intérêt légitime (art.&nbsp;6.1.f RGPD) — prévention de la fraude</td><td>Durée de vie de l'abonnement chez la boutique — <strong>survit à la suppression du compte</strong></td></tr>
+  </table>
+  </div>
 
-  <h2>4. Ce que nous ne faisons pas</h2>
+  <h2>4. Votre voix ne quitte jamais votre téléphone</h2>
+  <p>La reconnaissance des commandes vocales (« RyderCom, … ») fonctionne <strong>entièrement sur votre appareil</strong>. Le moteur de reconnaissance est embarqué dans l'application : aucun extrait sonore, aucune transcription, aucun mot-clé n'est envoyé à nos serveurs ni à un tiers.</p>
+  <p>Vos conversations entre motards transitent chiffrées par notre serveur pour être relayées aux autres membres de la meute, en temps réel. Elles ne sont <strong>ni enregistrées, ni stockées, ni écoutées, ni analysées</strong>. Rien n'en subsiste une fois la phrase transmise.</p>
+
+  <h2>5. Ce que nous ne faisons pas</h2>
   <p>— Nous n'enregistrons pas vos conversations audio<br>
-  — Nous ne vendons jamais vos donnees a des tiers<br>
-  — Nous n'utilisons pas vos donnees a des fins publicitaires</p>
+  — Nous ne vendons ni ne partageons jamais vos données à des tiers<br>
+  — Nous n'utilisons pas vos données à des fins publicitaires<br>
+  — Nous ne vous géolocalisons pas et ne conservons aucun trajet</p>
 
-  <h2>5. Vos droits (RGPD)</h2>
-  <p>Conformement au Reglement General sur la Protection des Donnees (UE) 2016/679, vous disposez des droits suivants : acces, rectification, effacement, portabilite, opposition.</p>
-  <p>Pour exercer ces droits : <a href="mailto:f2i.consulting@gmail.com">f2i.consulting@gmail.com</a></p>
+  <h2 id="appareils">6. Limite d'appareils, et ce qui subsiste après la suppression du compte</h2>
+  <div class="key">
+  <p>Un abonnement RyderCrew est <strong>personnel</strong>. Pour empêcher qu'il soit partagé entre un nombre illimité de personnes, chaque abonnement mémorise les téléphones sur lesquels il a été activé, dans la limite de <strong>deux appareils</strong>. L'activation sur un troisième téléphone libère la place du plus anciennement utilisé, lequel ne peut alors plus revendiquer cet abonnement pendant <strong>30 jours</strong>. Vous êtes averti par e-mail si votre abonnement est rattaché à un autre compte.</p>
+  <p>Cette mémoire ne contient <strong>pas</strong> l'identifiant de votre téléphone. Elle ne contient qu'une <strong>empreinte cryptographique irréversible</strong> (HMAC-SHA256, avec une clé secrète que nous seuls détenons) : deux empreintes identiques prouvent qu'il s'agit du même appareil, mais l'empreinte ne permet ni de retrouver le téléphone, ni de vous identifier. C'est une pseudonymisation au sens de l'article 32 du RGPD.</p>
+  <p><strong>Cette empreinte est attachée à l'abonnement, pas à votre compte — elle survit donc volontairement à la suppression de votre compte RyderCom.</strong> Sans cela, il suffirait de supprimer et recréer un compte pour remettre le compteur à zéro et faire tourner un abonnement unique entre des dizaines de personnes.</p>
+  <p>Ce choix est encadré. Ce qui subsiste après l'effacement de votre compte est une valeur qui ne désigne plus personne : elle n'est rattachée à aucun nom, aucune adresse e-mail, aucun pseudo. Elle disparaît avec l'abonnement lui-même. Et elle protège aussi les utilisateurs honnêtes : quelqu'un qui supprime son compte par erreur et le recrée <em>sur son propre téléphone</em> est reconnu immédiatement, sans aucune pénalité.</p>
+  <p>Si vous estimez que ce traitement vous porte préjudice, vous pouvez vous y opposer (voir §&nbsp;10) en nous écrivant. Nous examinerons votre demande au regard de l'intérêt légitime invoqué.</p>
+  </div>
 
-  <h2>6. Droits des residents californiens (CCPA)</h2>
-  <p>Conformement au California Consumer Privacy Act, les residents californiens disposent de droits supplementaires : droit de savoir quelles donnees sont collectees, droit de suppression, droit de non-discrimination.</p>
-  <p>Contact : <a href="mailto:f2i.consulting@gmail.com">f2i.consulting@gmail.com</a></p>
+  <h2>7. Qui d'autre voit vos données</h2>
+  <p>Nous ne vendons rien et ne partageons rien à des fins commerciales. Nous nous appuyons en revanche sur des prestataires techniques, strictement pour faire fonctionner le service :</p>
+  <div class="wrap">
+  <table>
+    <tr><th>Prestataire</th><th>Rôle</th><th>Localisation des données</th></tr>
+    <tr><td>Google (Firebase)</td><td>Authentification des comptes et base de données</td><td>Union européenne (multi-région <em>eur3</em>)</td></tr>
+    <tr><td>Hetzner</td><td>Serveur audio et serveur d'accès aux sessions</td><td>Allemagne</td></tr>
+    <tr><td>Brevo</td><td>Envoi des e-mails de service</td><td>Union européenne</td></tr>
+    <tr><td>Apple / Google</td><td>Encaissement et gestion des abonnements</td><td>Selon la boutique — voir leurs politiques respectives</td></tr>
+  </table>
+  </div>
+  <p>Nos serveurs applicatifs et nos bases de données sont hébergés dans l'Union européenne. Certains de ces prestataires appartiennent à des groupes établis aux États-Unis et sont susceptibles d'y accéder pour la maintenance ; ces accès sont encadrés par les clauses contractuelles types de la Commission européenne.</p>
 
-  <h2>7. Suppression du compte</h2>
-  <p>Vous pouvez supprimer votre compte depuis les parametres de l'application. Toutes vos donnees seront effacees dans un delai de 30 jours.</p>
+  <h2>8. Suppression du compte</h2>
+  <p>Vous pouvez supprimer votre compte à tout moment depuis les paramètres de l'application, sans avoir à nous écrire.</p>
+  <p>Votre compte, votre profil, votre pseudo, votre adresse e-mail et vos données de session sont alors effacés sous 30 jours. <strong>Seule subsiste l'empreinte d'appareil décrite au §&nbsp;6</strong>, qui ne vous identifie plus. Nous préférons vous le dire clairement plutôt que de vous promettre un effacement total qui n'en serait pas un.</p>
+  <p>La suppression de votre compte RyderCom <strong>n'annule pas votre abonnement</strong> : celui-ci appartient à votre compte Google Play ou App Store et doit être résilié depuis la boutique concernée.</p>
 
-  <h2>8. Modifications</h2>
-  <p>Nous nous reservons le droit de modifier cette politique. Vous serez notifie de tout changement significatif via l'application ou par email.</p>
+  <h2>9. Sécurité</h2>
+  <p>Les échanges entre l'application et nos serveurs sont chiffrés (TLS). Les identifiants d'appareil sont pseudonymisés avant tout stockage. L'accès aux données de production est restreint et journalisé. Aucun système n'étant infaillible, nous vous informerions sans délai en cas de violation susceptible d'engendrer un risque pour vos droits.</p>
 
-  <h2>9. Contact</h2>
+  <h2>10. Vos droits (RGPD)</h2>
+  <p>Conformément au Règlement Général sur la Protection des Données (UE) 2016/679, vous disposez des droits d'accès, de rectification, d'effacement, de limitation, de portabilité et d'opposition.</p>
+  <p>Pour les exercer : <a href="mailto:f2i.consulting@gmail.com">f2i.consulting@gmail.com</a>. Nous répondons sous un mois.</p>
+  <p>Vous pouvez également introduire une réclamation auprès de la CNIL, 3 place de Fontenoy, 75007 Paris — <a href="https://www.cnil.fr" target="_blank" rel="noopener">www.cnil.fr</a>.</p>
+
+  <h2>11. Résidents de Californie</h2>
+  <p>F2I Consulting n'atteint pas les seuils d'assujettissement du California Consumer Privacy Act (CCPA/CPRA). Nous appliquons néanmoins ses principes.</p>
+  <p>Les catégories de données que nous collectons sont décrites au §&nbsp;3 : identifiants (adresse e-mail, empreinte d'appareil pseudonymisée), informations commerciales (état de l'abonnement) et données d'utilisation techniques. Elles sont collectées aux seules fins décrites dans cette politique.</p>
+  <p><strong>Nous ne vendons ni ne partageons vos informations personnelles</strong>, au sens que le CCPA donne à ces termes, et ne l'avons jamais fait. Nous ne collectons aucune information personnelle sensible au sens du CPRA.</p>
+  <p>Vous disposez du droit de savoir quelles données sont collectées, du droit d'en demander la suppression, du droit d'en demander la correction, et du droit de ne subir aucune discrimination pour avoir exercé ces droits. Pour les exercer : <a href="mailto:f2i.consulting@gmail.com">f2i.consulting@gmail.com</a>.</p>
+
+  <h2>12. Modifications</h2>
+  <p>Nous pouvons modifier cette politique. Tout changement significatif vous sera notifié dans l'application ou par e-mail, et la date de version en tête de page sera mise à jour.</p>
+
+  <h2>13. Contact</h2>
   <p><a href="mailto:f2i.consulting@gmail.com">f2i.consulting@gmail.com</a></p>
 
-  <p style="margin-top:40px;font-size:12px;color:#9A9A9A;">© 2026 RyderCom® — F2I Consulting — Tous droits reserves</p>
+  <p style="margin-top:40px;font-size:12px;color:#9A9A9A;">© 2026 RyderCom® — F2I Consulting — Tous droits réservés</p>
+  </div>
+
+  <!-- ══════════════════════════ ENGLISH ══════════════════════════ -->
+  <div data-l="en" hidden>
+  <div class="date">Privacy Policy — Version 2.0 — August 2026</div>
+
+  <h2>1. Who we are</h2>
+  <p>RyderCom is published by F2I Consulting, France, acting as data controller. RyderCom® is a trademark registered with the INPI.</p>
+  <p>Contact: <a href="mailto:f2i.consulting@gmail.com">f2i.consulting@gmail.com</a></p>
+
+  <h2>2. Minimum age</h2>
+  <p>RyderCom may only be used by people aged 16 or over. By creating an account, you confirm that you meet this requirement.</p>
+
+  <h2>3. Data we collect, why, and on what legal basis</h2>
+  <p>RyderCom collects only the data needed to run the service. For each item, here is why we process it, on what legal basis, and how long we keep it.</p>
+  <div class="wrap">
+  <table>
+    <tr><th>Data</th><th>Purpose</th><th>Legal basis</th><th>Retention</th></tr>
+    <tr><td>E-mail address</td><td>Identification, account security, service messages</td><td>Performance of the contract</td><td>Lifetime of the account, then erased within 30 days</td></tr>
+    <tr><td>Nickname, profile, bike, preferences</td><td>Running the app and showing you to the other members of your pack</td><td>Performance of the contract</td><td>Lifetime of the account, then erased within 30 days</td></tr>
+    <tr><td>Session data (participants, timestamps, invitations)</td><td>Letting a pack ride together</td><td>Performance of the contract</td><td>Deleted when the session ends</td></tr>
+    <tr><td>Technical data (device model, OS, app version)</td><td>Support and diagnostics</td><td>Legitimate interest (delivering a service that works)</td><td>12 months</td></tr>
+    <tr><td>Diagnostic logs</td><td>Investigating an incident you report to us</td><td>Your explicit act of sending them</td><td>12 months</td></tr>
+    <tr><td>Store purchase identifier (Google&nbsp;Play, App&nbsp;Store)</td><td>Verifying that a subscription is genuine and active</td><td>Performance of the contract</td><td>Lifetime of the subscription at the store</td></tr>
+    <tr><td><strong>Device fingerprint</strong> (see §&nbsp;6)</td><td>Preventing a single subscription from being shared among an unlimited number of people</td><td>Legitimate interest (Art.&nbsp;6(1)(f) GDPR) — fraud prevention</td><td>Lifetime of the subscription at the store — <strong>survives account deletion</strong></td></tr>
+  </table>
+  </div>
+
+  <h2>4. Your voice never leaves your phone</h2>
+  <p>Voice command recognition ("RyderCom, …") runs <strong>entirely on your device</strong>. The recognition engine is embedded in the app: no audio, no transcript and no keyword is ever sent to our servers or to any third party.</p>
+  <p>Your conversations with other riders pass through our server encrypted, so they can be relayed to the rest of your pack in real time. They are <strong>never recorded, stored, listened to or analysed</strong>. Nothing remains once the sentence has been delivered.</p>
+
+  <h2>5. What we do not do</h2>
+  <p>— We do not record your audio conversations<br>
+  — We never sell or share your data with third parties<br>
+  — We do not use your data for advertising<br>
+  — We do not track your location and keep no record of your rides</p>
+
+  <h2>6. Device limit, and what remains after you delete your account</h2>
+  <div class="key">
+  <p>A RyderCrew subscription is <strong>personal</strong>. To prevent it from being shared among an unlimited number of people, each subscription remembers the phones it has been activated on, up to <strong>two devices</strong>. Activating it on a third phone releases the least recently used one, which can then no longer claim that subscription for <strong>30 days</strong>. You are notified by e-mail if your subscription is attached to another account.</p>
+  <p>This record does <strong>not</strong> contain your phone's identifier. It contains only an <strong>irreversible cryptographic fingerprint</strong> (HMAC-SHA256, using a secret key held by us alone): two identical fingerprints prove it is the same device, but a fingerprint cannot be traced back to the phone or used to identify you. This is pseudonymisation within the meaning of Article 32 GDPR.</p>
+  <p><strong>This fingerprint is attached to the subscription, not to your account — so it deliberately survives the deletion of your RyderCom account.</strong> Without this, deleting and re-creating an account would be enough to reset the counter and rotate a single subscription among dozens of people.</p>
+  <p>This choice is bounded. What remains after your account is erased is a value that no longer identifies anyone: it is linked to no name, no e-mail address and no nickname. It disappears together with the subscription itself. It also protects honest users: someone who deletes their account by mistake and re-creates it <em>on their own phone</em> is recognised immediately, with no penalty whatsoever.</p>
+  <p>If you believe this processing harms you, you may object to it (see §&nbsp;10) by writing to us. We will review your request against the legitimate interest relied upon.</p>
+  </div>
+
+  <h2>7. Who else sees your data</h2>
+  <p>We sell nothing and share nothing for commercial purposes. We do rely on technical providers, strictly in order to run the service:</p>
+  <div class="wrap">
+  <table>
+    <tr><th>Provider</th><th>Role</th><th>Where the data sits</th></tr>
+    <tr><td>Google (Firebase)</td><td>Account authentication and database</td><td>European Union (<em>eur3</em> multi-region)</td></tr>
+    <tr><td>Hetzner</td><td>Audio server and session access server</td><td>Germany</td></tr>
+    <tr><td>Brevo</td><td>Sending service e-mails</td><td>European Union</td></tr>
+    <tr><td>Apple / Google</td><td>Payment and subscription management</td><td>As per the store — see their respective policies</td></tr>
+  </table>
+  </div>
+  <p>Our application servers and databases are hosted in the European Union. Some of these providers belong to groups established in the United States and may access data from there for maintenance purposes; such access is governed by the European Commission's Standard Contractual Clauses.</p>
+
+  <h2>8. Deleting your account</h2>
+  <p>You can delete your account at any time from the app settings, without having to write to us.</p>
+  <p>Your account, profile, nickname, e-mail address and session data are then erased within 30 days. <strong>Only the device fingerprint described in §&nbsp;6 remains</strong>, and it no longer identifies you. We would rather tell you this plainly than promise a complete erasure that would not be one.</p>
+  <p>Deleting your RyderCom account <strong>does not cancel your subscription</strong>: the subscription belongs to your Google Play or App Store account and must be cancelled from that store.</p>
+
+  <h2>9. Security</h2>
+  <p>Traffic between the app and our servers is encrypted (TLS). Device identifiers are pseudonymised before any storage. Access to production data is restricted and logged. As no system is infallible, we would inform you without delay of any breach likely to create a risk to your rights.</p>
+
+  <h2>10. Your rights (GDPR)</h2>
+  <p>Under the General Data Protection Regulation (EU) 2016/679, you have the rights of access, rectification, erasure, restriction, portability and objection.</p>
+  <p>To exercise them: <a href="mailto:f2i.consulting@gmail.com">f2i.consulting@gmail.com</a>. We reply within one month.</p>
+  <p>You may also lodge a complaint with the French supervisory authority, CNIL, 3 place de Fontenoy, 75007 Paris — <a href="https://www.cnil.fr" target="_blank" rel="noopener">www.cnil.fr</a>.</p>
+
+  <h2>11. California residents</h2>
+  <p>F2I Consulting does not meet the thresholds that trigger the California Consumer Privacy Act (CCPA/CPRA). We nevertheless apply its principles.</p>
+  <p>The categories of data we collect are described in §&nbsp;3: identifiers (e-mail address, pseudonymised device fingerprint), commercial information (subscription status) and technical usage data. They are collected solely for the purposes set out in this policy.</p>
+  <p><strong>We do not sell or share your personal information</strong> as those terms are defined by the CCPA, and never have. We collect no sensitive personal information within the meaning of the CPRA.</p>
+  <p>You have the right to know what data is collected, to request its deletion, to request its correction, and not to be discriminated against for exercising those rights. To exercise them: <a href="mailto:f2i.consulting@gmail.com">f2i.consulting@gmail.com</a>.</p>
+
+  <h2>12. Changes</h2>
+  <p>We may amend this policy. Any significant change will be notified in the app or by e-mail, and the version date at the top of this page will be updated.</p>
+
+  <h2>13. Contact</h2>
+  <p><a href="mailto:f2i.consulting@gmail.com">f2i.consulting@gmail.com</a></p>
+
+  <p style="margin-top:40px;font-size:12px;color:#9A9A9A;">© 2026 RyderCom® — F2I Consulting — All rights reserved</p>
+  </div>
+
+<script>
+(function () {
+  var TITRES = { fr: "RyderCom — Politique de confidentialité", en: "RyderCom — Privacy Policy" };
+  var bFr = document.getElementById('btnFr'), bEn = document.getElementById('btnEn');
+  function set(l) {
+    document.documentElement.lang = l;
+    document.title = TITRES[l];
+    var blocs = document.querySelectorAll('[data-l]');
+    for (var i = 0; i < blocs.length; i++) blocs[i].hidden = (blocs[i].getAttribute('data-l') !== l);
+    bFr.className = (l === 'fr') ? 'on' : '';
+    bEn.className = (l === 'en') ? 'on' : '';
+    try { localStorage.setItem('rc_legal_lang', l); } catch (e) {}
+  }
+  var choix = null;
+  try { choix = localStorage.getItem('rc_legal_lang'); } catch (e) {}
+  if (choix !== 'fr' && choix !== 'en') {
+    choix = String(navigator.language || 'fr').toLowerCase().indexOf('fr') === 0 ? 'fr' : 'en';
+  }
+  bFr.onclick = function () { set('fr'); };
+  bEn.onclick = function () { set('en'); };
+  set(choix);
+})();
+</script>
 </body>
 </html>
